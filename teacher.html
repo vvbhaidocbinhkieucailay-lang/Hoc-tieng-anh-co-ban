@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Soạn bài – English Basics</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✏️</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/teacher.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span aria-hidden="true">✏️</span> Soạn bài</a>
+    <div class="tools">
+      <button class="chip" id="btnSave" type="button">💾 Lưu nháp</button>
+      <button class="chip" id="btnPreview" type="button">👀 Xem trước</button>
+      <button class="chip" id="btnApply" type="button" aria-pressed="false">📌 Áp dụng trên máy này</button>
+      <button class="chip" id="btnDownload" type="button">⬇️ Tải lessons.js</button>
+      <label class="chip file-chip">📂 Mở tệp<input type="file" id="fileOpen" accept=".js,.json" hidden></label>
+    </div>
+  </header>
+  <p class="warn" id="status" hidden></p>
+
+  <main class="teacher">
+    <details class="card howto">
+      <summary><b>Quy trình 4 bước để cập nhật bài cho học sinh</b></summary>
+      <ol>
+        <li>Sửa nội dung ở trang này (tự lưu nháp trên máy cô).</li>
+        <li>Bấm <b>👀 Xem trước</b> để thử như học sinh. Dạy ngay trên máy chiếu? Bấm <b>📌 Áp dụng trên máy này</b> – trang học sinh trên máy này dùng luôn bài cô soạn, không cần GitHub.</li>
+        <li>Bấm <b>⬇️ Tải lessons.js</b>.</li>
+        <li>Trên GitHub: mở thư mục <code>data</code> → <b>Add file → Upload files</b> → kéo tệp <code>lessons.js</code> vào → <b>Commit changes</b>. Khoảng 1–2 phút sau trang học sinh tự cập nhật.</li>
+      </ol>
+      <p class="muted small">Tệp MP3 bài nghe: tải vào thư mục <code>audio/</code> trên GitHub, rồi ghi đường dẫn, ví dụ <code>audio/greetings.mp3</code>. Ảnh riêng: tải vào <code>images/</code>, ghi <code>images/ten-anh.png</code> (nên &lt; 200 KB). Trang này không cần đăng nhập vì nó chỉ tạo tệp trên máy cô; chỉ người có quyền vào repo GitHub mới thay được bài.</p>
+    </details>
+
+    <div class="layout">
+      <aside class="card side">
+        <h2>Chủ đề</h2>
+        <ol id="topicList" class="topic-list"></ol>
+        <button class="btn small" id="addTopic" type="button">＋ Thêm chủ đề</button>
+        <div id="checks" class="checks"></div>
+      </aside>
+      <section id="editor" class="editor"></section>
+    </div>
+  </main>
+
+  <script src="data/config.js"></script>
+  <script src="data/lessons.js"></script>
+  <script src="assets/common.js"></script>
+  <script src="assets/teacher.js"></script>
+</body>
+</html>
