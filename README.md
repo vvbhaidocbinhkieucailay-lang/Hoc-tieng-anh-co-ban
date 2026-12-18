@@ -72,3 +72,15 @@ Thêm một chủ đề bằng tay: chép một khối `{ id: …, words: […],
 ## Bản quyền nội dung
 
 Từ vựng, câu ví dụ, bài nghe và câu hỏi được biên soạn riêng cho dự án; ảnh minh họa dùng emoji. Tài liệu bên ngoài chỉ dẫn link.
+
+## Bản xem trước 6 bước
+
+Mở index.html sau khi giải nén, giữ nguyên thư mục assets và data. Trang mới chia bài thành nhóm 5 từ. Bấm Bắt đầu học để dùng hồ sơ gốc, hoặc vào Cá nhân để tạo hồ sơ riêng trước khi học trên máy dùng chung. Bản cơ bản ở classic.html giữ bài nghe, kiểm tra và lịch sử gốc. Đường dẫn cũ dạng #/t/ vẫn mở bài gốc.
+
+Bản mới lưu eb_learn_v2, eb_ids_v2 và eb_active_v2. Hồ sơ bổ sung dùng hậu tố riêng. Trang dùng thử của cô có hậu tố _demo. Tiến độ cũ không quy đổi thành XP. Không xóa dữ liệu trình duyệt. Đổi máy, đổi địa chỉ hoặc mở tệp tải về có thể dùng vùng lưu khác. Đóng các tab học khác trước khi chuyển hồ sơ. Đây không phải hệ thống đăng nhập.
+
+Bấm Cá nhân → Tải báo cáo ẩn tên, gửi tệp riêng cho cô. Cô mở teacher.html → Thống kê lớp, chọn một tệp mới nhất của mỗi em cùng lớp → Tải CSV. Không đưa tệp học sinh lên GitHub. Không có cơ sở dữ liệu lớp hay xác minh người gửi. Thống kê chỉ gồm lượt mới.
+
+Bản thu bị loại bỏ khi rời thẻ. Phát âm phụ thuộc giọng máy. Nếu thiếu giọng, em dùng gợi ý chữ. Lượt có gợi ý không được XP. Mỗi câu đúng độc lập được 5 XP, hoàn tất nhóm lần đầu thêm 10 XP. Trả lời sai hẹn sau 10 phút, phân vân sau 20 phút. Các mốc tiếp theo là 1, 3, 7, 14, 30 ngày. Ôn sớm không đẩy xa hạn. Số từ thuộc đòi hỏi đúng lại khi đến hạn. Nội dung chỉnh sửa nên giữ mã chủ đề, trật tự và chính tả của từ để tránh làm lệch vị trí đang học.
+
+Không cần máy chủ để học với kho mặc định. Font trực tuyến là tùy chọn. Khi mất mạng nên mở bản đã giải nén. Không có bộ nhớ đệm PWA. Chưa triển khai nhánh này lên Pages.

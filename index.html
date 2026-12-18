@@ -1,52 +1,19 @@
 <!doctype html>
 <html lang="vi">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>English Basics</title>
-  <meta name="description" content="Học từ vựng, phát âm, luyện nghe và kiểm tra tiếng Anh cơ bản theo chủ đề.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎧</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#08766b">
+<title>English Basics · Cô Thu Hiền</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/learn.css">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&amp;family=Nunito:wght@700;800;900&amp;display=swap">
 </head>
 <body>
-  <a class="skip" href="#app">Bỏ qua đến nội dung</a>
-  <div id="draftBanner" class="draft" hidden>👀 Đang xem trước bản nháp của giáo viên – học sinh chưa thấy nội dung này.</div>
-  <header class="topbar">
-    <a class="brand" href="#/"><span aria-hidden="true">🎧</span> <span id="brandTitle">English Basics</span></a>
-    <div class="tools">
-      <button class="chip" id="accentBtn" type="button">🇬🇧 Anh-Anh</button>
-      <button class="chip" id="slowBtn" type="button" aria-pressed="false">🐇 Thường</button>
-      <a class="chip" href="#/progress">📊 Tiến độ</a>
-    </div>
-  </header>
-  <p id="voiceWarn" class="warn" hidden></p>
-
-  <main id="app" tabindex="-1"><noscript>Hãy bật JavaScript để sử dụng trang học.</noscript></main>
-
-  <dialog id="profileDlg" aria-labelledby="dlgTitle">
-    <form method="dialog">
-      <h2 id="dlgTitle">Chào em! 👋</h2>
-      <p class="muted">Nhập tên để lưu tiến độ và gửi điểm cho cô. Tên chỉ lưu trên máy của em.</p>
-      <label>Họ và tên <input name="name" autocomplete="name" maxlength="60" required></label>
-      <label>Lớp <input name="className" maxlength="20" placeholder="VD: 10A1"></label>
-      <div class="row between">
-        <button type="button" class="btn ghost" data-skip>Để sau</button>
-        <button class="btn" type="submit">Bắt đầu học</button>
-      </div>
-    </form>
-  </dialog>
-
-  <footer class="foot">
-    <span>Phát âm dùng giọng đọc có sẵn của trình duyệt (Chrome/Edge/Safari).</span>
-    <a href="teacher.html">Trang giáo viên</a>
-  </footer>
-
-  <script src="data/config.js"></script>
-  <script src="data/lessons.js"></script>
-  <script src="assets/common.js"></script>
-  <script src="assets/app.js"></script>
-</body>
-</html>
+<a class="skip" href="#content">Đến bài học</a>
+<header><div class="wrap row"><button class="logo" data-a="home"><span>🎧</span><span>English Basics<small>Học tiếng Anh cùng cô Thu Hiền</small></span></button><nav></nav><button id="me" data-a="me"></button></div></header>
+<div id="notice" role="status"></div>
+<main id="content" class="wrap" tabindex="-1"><p>Đang mở bài học… Nếu chưa thấy nội dung, hãy giải nén đầy đủ thư mục hoặc <a href="classic.html">mở bản cơ bản</a>.</p></main>
+<footer class="wrap"><a id="oldSite" href="classic.html">Bản cơ bản</a> · <a href="teacher.html">Trang giáo viên</a></footer>
+<script src="data/config.js"></script><script src="data/lessons.js"></script><script src="assets/common.js"></script><script src="assets/learn.js"></script>
+</body></html>

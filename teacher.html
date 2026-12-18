@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex">
   <title>Soạn bài – English Basics</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✏️</text></svg>">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <link media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/teacher.css">
 </head>
@@ -35,6 +35,7 @@
       <p class="muted small">Tệp MP3 bài nghe: tải vào thư mục <code>audio/</code> trên GitHub, rồi ghi đường dẫn, ví dụ <code>audio/greetings.mp3</code>. Ảnh riêng: tải vào <code>images/</code>, ghi <code>images/ten-anh.png</code> (nên &lt; 200 KB). Trang này không cần đăng nhập vì nó chỉ tạo tệp trên máy cô; chỉ người có quyền vào repo GitHub mới thay được bài.</p>
     </details>
 
+    <details class="card howto"><summary><b>Thống kê lớp từ báo cáo ẩn tên</b></summary><p>Chọn một tệp mới nhất cho mỗi em trong cùng một lớp. Không chọn trùng. Tệp chỉ đọc trên máy cô, không gửi lên mạng.</p><label>Chọn tệp JSON <input id="reports" type="file" multiple accept=".json"></label><p id="total" role="status"></p><button id="csv" class="btn" hidden>Tải CSV cho Excel</button></details>
     <div class="layout">
       <aside class="card side">
         <h2>Chủ đề</h2>

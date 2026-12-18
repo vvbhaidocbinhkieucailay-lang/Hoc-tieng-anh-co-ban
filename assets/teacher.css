@@ -36,3 +36,10 @@ textarea { min-height: 110px; }
 .audio-prev { width: 100%; margin: 6px 0; }
 .fields input[type=color] { height: 44px; padding: 4px; }
 .chip[aria-pressed=true] { background: var(--good-soft); border-color: var(--good); }
+.teacher{--brand:#006e62;--brand-soft:#dff6ef;--line:#d4e3e8}
+.teacher .card{border-radius:19px;box-shadow:0 4px 17px #243b5510}
+.teacher h2{display:flex;align-items:center;flex-wrap:wrap;gap:8px;justify-content:space-between}
+.teacher details summary{cursor:pointer;min-height:44px;padding:9px}
+.teacher .icon-btn{min-width:44px;min-height:44px}
+.teacher input:not([type=radio]){min-height:44px}
+@media(prefers-color-scheme:dark){.teacher{--brand:#83eed9;--brand-soft:#16463f;--line:#425466}}

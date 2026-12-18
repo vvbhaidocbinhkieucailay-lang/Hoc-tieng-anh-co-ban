@@ -17,6 +17,8 @@
 
   /* ---------- Trạng thái học sinh ---------- */
   const K = { profile: "eb_profile", progress: "eb_progress_v1", wrong: "eb_wrong_v1", history: "eb_history_v1", accent: "eb_accent", rate: "eb_rate" };
+  const suffix = params.get("preview")==="1" ? "_demo" : store.get("eb_active_v2","");
+  if (suffix) for (const k of ["profile","progress","wrong","history"]) K[k]+=suffix;
   let profile = store.get(K.profile, null);
   let progress = store.get(K.progress, {});
   let wrong = store.get(K.wrong, {});

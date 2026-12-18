@@ -278,3 +278,32 @@
   function drawAll() { drawList(); drawEditor(); checks(); }
   drawAll();
 })();
+
+// Tổng hợp tại máy giáo viên, không lưu danh sách học sinh
+(() => {
+ const input=document.querySelector('#reports'), out=document.querySelector('#total'), csv=document.querySelector('#csv');
+ let rows;
+ input.onchange=async()=>{
+  csv.hidden=true;
+  const counts=new Map();let n=0,rounds=0,mastered=0;
+  const valid=x=>Number.isSafeInteger(x)&&x>=0&&x<1000000;
+  for(const file of input.files){
+   try {
+    if(file.size>1000000)continue;
+    const r=JSON.parse(await file.text());
+    if(r.format!=='eb2'||!valid(r.rounds)||!valid(r.mastered)||!Array.isArray(r.errors)||!r.errors.every(x=>Array.isArray(x)&&typeof x[0]==='string'&&valid(x[1])))continue;
+    n++;rounds+=r.rounds;mastered+=r.mastered;
+    for(const [word,k] of r.errors)counts.set(word,(counts.get(word)||0)+k)
+   } catch { /* Bỏ qua tệp không đọc được */ }
+  }
+  const sorted=[...counts].sort((a,b)=>b[1]-a[1]);
+  out.textContent=n+' / '+input.files.length+' báo cáo hợp lệ · '+rounds+' lượt hoàn tất · '+mastered+' lượt từ đã thuộc. Từ sai nhiều nhất — '+(sorted.slice(0,10).map(([w,k])=>w+' ('+k+')').join(', ')||'Chưa có');
+  rows=[['Báo cáo','Lượt hoàn tất','Tổng số từ thuộc'],[n,rounds,mastered],[],['Từ','Số lần sai'],...sorted];csv.hidden=!n
+ };
+ csv.onclick=()=>{
+  const quote=x=>'"'+String(x).replace(/^\s*[=+@-]/,"'$&").replace(/"/g,'""')+'"';
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob(['\uFEFF'+rows.map(row=>row.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}));
+  link.download='tong-hop-lop.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+ }
+})();

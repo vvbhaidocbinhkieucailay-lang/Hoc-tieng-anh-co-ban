@@ -218,3 +218,9 @@ h1, h2, .brand, .topic-name, .word, .result-score { font-weight: 900; letter-spa
 @keyframes pop { 0% { transform: scale(.6); opacity: 0; } 70% { transform: scale(1.12); } 100% { transform: scale(1); opacity: 1; } }
 @keyframes fall { to { transform: translateY(110vh) rotate(540deg); opacity: .2; } }
 @media (prefers-reduced-motion: reduce) { .brand span, .flash-pic .emoji, .result-ico, .confetti { animation: none !important; display: inline; } .confetti { display: none; } }
+
+/* Vùng chạm ở trình soạn bài và bài gốc */
+body button,body .btn,body .chip,body .icon-btn,body .mini,body .link,body .back{min-width:44px;min-height:44px}
+body .back,body .link{display:inline-flex;align-items:center}
+@media(max-width:860px){.teacher .layout,.teacher .editor,.teacher .card,.teacher .side,.teacher .wtable td,.teacher .wtable input{min-width:0;max-width:100%}.teacher .wtable tr{grid-template-columns:repeat(2,minmax(0,1fr))}.teacher .wtable .act{grid-column:1/-1}}
+body .btn.small,body button.opt{min-height:44px;min-width:44px} [hidden]{display:none!important}
